@@ -6,7 +6,7 @@ function NotesLoader() {
           {/* title */}
           <div className="h-6 w-2/3 bg-highlightednotecolor rounded"></div>
 
-          {/* date and preview */}
+          {/* date and preview  */}
           <div className="flex gap-4">
             <div className="h-4 w-20 bg-highlightednotecolor rounded"></div>
             <div className="h-4 w-full bg-highlightednotecolor rounded"></div>
